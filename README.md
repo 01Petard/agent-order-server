@@ -83,19 +83,3 @@ MCP 方式暴露以下工具供 AI Agent 调用（通过 `spring-ai-starter-mcp-
 | POST | `/order/list`    | 订单列表   |
 | POST | `/order/complete` | 完成订单   |
 | POST | `/order/cancel`  | 取消订单   |
-
-## 部署说明
-
-### 独立部署
-
-```bash
-# 构建
-mvn clean package -DskipTests
-
-# 运行
-java -jar target/order-server-0.0.1-SNAPSHOT.jar --server.port=8083
-```
-
-### 与 agent-client-server 配合
-
-`agent-client-server` 默认已集成订单业务逻辑，无需启动此服务也可使用完整订单功能。
